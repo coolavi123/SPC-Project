@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment Component</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="trigger-container">
+        <button id="openCommentsBtn">
+            Comments
+            <span id="commentBadge">1</span>
+        </button>
+    </div>
+
+    <div id="commentDialog" class="hidden">
+        
+        <div class="dialog-header">
+            <div class="header-title">
+                <i class="fa-regular fa-message"></i>
+                <span>Comment</span>
+            </div>
+            <button id="closeCommentsBtn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="dialog-body">
+            
+            <div class="old-comment">
+                <div class="user-info">
+                    <div class="avatar">VG</div>
+                    <span class="user-name">Vishwas Gopal Ayyar</span>
+                    <span class="time-stamp">12:45 pm</span>
+                </div>
+                <div class="comment-bubble">
+                    All values form Scheme 1 and Scheme 4 are breached
+                </div>
+            </div>
+
+            <div id="interactiveCard">
+                
+                <div id="formView">
+                    <div class="field-group">
+                        <label class="field-title">Current value</label>
+                        <p class="current-value-text">The quick brown fox jumps over the lazy dog</p>
+                    </div>
+
+                    <div class="field-group">
+                        <label class="input-label">Field label</label>
+                        <input type="text" id="fieldLabelInput" placeholder="Placeholder">
+                    </div>
+
+                    <div class="field-group">
+                        <label class="input-label">Comment</label>
+                        <textarea id="commentTextInput" rows="2" placeholder="Please provide a reason for the change"></textarea>
+                    </div>
+
+                    <div class="field-group">
+                        <label class="input-label">Upload support document</label>
+                        <div class="file-upload-wrapper">
+                            <input type="text" id="fileNameDisplay" placeholder="Select a file to upload" readonly>
+                            <i class="fa-solid fa-upload"></i>
+                            <input type="file" id="hiddenFileInput">
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button id="discardFormBtn" class="btn-outline-red">Discard</button>
+                        <button id="submitSuggestionBtn" class="btn-solid-red">Submit Suggestion</button>
+                    </div>
+                </div>
+
+                <div id="submittedView" class="hidden">
+                    <div class="field-group">
+                        <label class="field-title">Current value</label>
+                        <p class="current-value-text">The quick brown fox jumps over the lazy dog</p>
+                    </div>
+
+                    <div class="field-group">
+                        <label class="field-title">Comment</label>
+                        <p id="displayCommentText" class="submitted-text-box"></p>
+                    </div>
+
+                    <div id="attachmentSection" class="hidden">
+                        <label class="field-title">Supporting document attached</label>
+                        <div class="attachment-card">
+                            <div class="attachment-details">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                <div>
+                                    <p id="displayFileNameText"></p>
+                                    <p class="file-size">2.5 MB</p>
+                                </div>
+                            </div>
+                            <div class="attachment-actions">
+                                <button><i class="fa-regular fa-eye"></i></button>
+                                <button><i class="fa-solid fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons border-top">
+                        <button id="deleteCommentBtn" class="btn-outline-orange">Delete Comment</button>
+                        <button id="editCommentBtn" class="btn-solid-red">Edit Comment</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
